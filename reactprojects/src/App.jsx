@@ -1,0 +1,31 @@
+import './App.css';
+import PaginationTest from "./components/01.pagination/test";
+import DigitalClock from './components/02.digitalclock';
+import StepProgressBarTest from './components/03.setpprogressbar/test';
+import RandomQuoteGenerator from './components/04.randomquotegenerator';
+import TooltipTest from './components/05.tooltips/test';
+import CurrencyConvertor from './components/06.currencyconvertor';
+import FilterProducts from './components/07.filtercard';
+import TipCalculator from './components/08.tipcalculator';
+import MusicPlayer from './components/09.musicplayer';
+
+function App() {
+
+  return (
+    <div className="App">
+      <h1 className="title">React JS Interview Projects</h1>
+      <PaginationTest />
+      <DigitalClock />
+      <StepProgressBarTest />
+      <RandomQuoteGenerator />
+      <TooltipTest />
+      <CurrencyConvertor />
+      <FilterProducts />
+      <TipCalculator />
+      <MusicPlayer />
+    </div>
+    
+  )
+}
+
+export default App;

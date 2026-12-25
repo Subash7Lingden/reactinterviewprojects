@@ -1,0 +1,15 @@
+
+
+
+.digital-clock {
+    margin-top: 30px;
+}
+.time {
+    font-size: 30px;
+    color: rgb(255, 145, 0);
+}
+.date {
+    font-size: 25px;
+    margin-top: 20px;
+    color:rgb(255, 0, 0)
+}

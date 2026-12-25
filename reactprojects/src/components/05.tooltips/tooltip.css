@@ -1,0 +1,14 @@
+.tooltip-container {
+    position: relative;
+    display: inline-block;
+}
+.tooltip {
+    position: absolute;
+    top: calc(-100% -50px);
+    transform: translate(-50%);
+    background-color: #000;
+    color: white;
+    padding: 15px;
+    border-radius: 8px;
+    min-width: 300px;
+}

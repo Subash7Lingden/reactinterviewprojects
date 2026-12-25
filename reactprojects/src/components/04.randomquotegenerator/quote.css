@@ -1,0 +1,32 @@
+.random-quote-generator {
+    margin: 20px 0px;
+}
+.quote-wrapper {
+    background-color: #000;
+    border-radius: 8px;
+    max-width: 500px;
+    margin: 30px auto;
+}
+.quote-wrapper p {
+    font-size: 18px;
+    color: yellow;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+.quote-wrapper{
+    font-size: 18px;
+    color: rgb(255, 0, 234);
+    margin-bottom: 10px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+.refresh-btn {
+   padding: 12px 20px;
+   border-radius: 8px; 
+   background-color: rgb(255, 140, 0);
+   font-size: 18px;
+   cursor: pointer;
+   border: none;
+   color: #000;
+   outline: none;
+}

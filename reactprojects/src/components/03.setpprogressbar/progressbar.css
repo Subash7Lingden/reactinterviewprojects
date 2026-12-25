@@ -1,0 +1,48 @@
+.steps {
+    display: flex;
+    justify-content: space-between;
+    max-width: 80%;
+    align-items: center;
+    margin: auto;
+    background-color: #f0f0f0;
+    border-radius: 8px;
+    padding: 10px;
+    margin-top: 20px;
+}
+.step {
+    flex-grow: 1;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    font-weight: bold;
+    background-color: #2196f3;
+    padding: 10px;
+    border-radius: 8px;
+    color: #000; 
+}
+
+.step.active {
+    background-color: #4caf50;
+    color: #ffffff;
+}
+
+.step-button-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin: 10px 20px;
+}
+.step-button-wrapper button {
+    padding: 12px 20px;
+    background-color: #f3f800;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    color:#000
+}
+.step-button-wrapper button:disabled {
+    color: #000;
+    opacity: 0.65;
+    cursor: not-allowed
+}
