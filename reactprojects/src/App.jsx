@@ -9,6 +9,7 @@ import FilterProducts from './components/07.filtercard';
 import TipCalculator from './components/08.tipcalculator';
 import MusicPlayer from './components/09.musicplayer';
 import ProgressBar from './components/10.customprogressbar';
+import BMICalculator from './components/11.bmicalculator';
 
 function App() {
 
@@ -25,6 +26,7 @@ function App() {
       <TipCalculator />
       <MusicPlayer />
       <ProgressBar />
+      <BMICalculator />
     </div>
     
   )
