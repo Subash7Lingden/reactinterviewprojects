@@ -10,6 +10,7 @@ import TipCalculator from './components/08.tipcalculator';
 import MusicPlayer from './components/09.musicplayer';
 import ProgressBar from './components/10.customprogressbar';
 import BMICalculator from './components/11.bmicalculator';
+import ButtonRippleEffect from './components/12.buttonrippleeffect';
 
 function App() {
 
@@ -27,6 +28,7 @@ function App() {
       <MusicPlayer />
       <ProgressBar />
       <BMICalculator />
+      <ButtonRippleEffect />
     </div>
     
   )
