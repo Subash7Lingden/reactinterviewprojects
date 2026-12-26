@@ -8,6 +8,7 @@ import CurrencyConvertor from './components/06.currencyconvertor';
 import FilterProducts from './components/07.filtercard';
 import TipCalculator from './components/08.tipcalculator';
 import MusicPlayer from './components/09.musicplayer';
+import ProgressBar from './components/10.customprogressbar';
 
 function App() {
 
@@ -23,6 +24,7 @@ function App() {
       <FilterProducts />
       <TipCalculator />
       <MusicPlayer />
+      <ProgressBar />
     </div>
     
   )
