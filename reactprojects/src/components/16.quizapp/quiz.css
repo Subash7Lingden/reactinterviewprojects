@@ -1,0 +1,50 @@
+.quiz {
+    max-width: 600px;
+    margin: auto;
+    text-align: center;
+    background-color: #f9f9f9;
+    padding: 25px;
+    border-radius: 8px;
+}
+.quiz h1 {
+    margin-bottom: 30px;
+    color: #333333;
+}
+.quiz ,options {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.quiz .options-wrapper h2 {
+    margin-bottom: 10px;
+    
+}
+.quiz .options-wrapper p {
+    font-size: 20px;
+    margin-bottom: 15px;
+    font-weight: bold;
+    color: red;
+}
+.quiz .options-wrapper .options .option {
+    width: 100%;
+    margin-bottom: 5px;
+    padding: 10px;
+    border: 1px solid #cccccc;
+    background-color: rgb(235, 163, 9);
+    font-size: 18px;
+    font-weight: bold;
+}
+.quiz .options-wrapper .options .option.selected {
+    background-color: rgb(9, 228, 68);
+    color: #ffffff;
+}
+.quiz .options .option,
+.quiz button {
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    background-color: #f3f800;
+    margin-bottom: 30px;
+    border-radius: 8px;
+    color:#000;
+}

@@ -14,6 +14,7 @@ import ButtonRippleEffect from './components/12.buttonrippleeffect';
 import DragAndDropFeature from './components/13.draganddrop';
 import FormValidation from './components/14.formvalidation';
 import FileUpload from './components/15.fileuploadandpreview';
+import Quiz from './components/16.quizapp';
 
 function App() {
 
@@ -35,6 +36,7 @@ function App() {
       <DragAndDropFeature />
       <FormValidation />
       <FileUpload />
+      <Quiz />
     </div>
     
   )
