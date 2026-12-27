@@ -12,6 +12,7 @@ import ProgressBar from './components/10.customprogressbar';
 import BMICalculator from './components/11.bmicalculator';
 import ButtonRippleEffect from './components/12.buttonrippleeffect';
 import DragAndDropFeature from './components/13.draganddrop';
+import FormValidation from './components/14.formvalidation';
 
 function App() {
 
@@ -31,6 +32,7 @@ function App() {
       <BMICalculator />
       <ButtonRippleEffect />
       <DragAndDropFeature />
+      <FormValidation />
     </div>
     
   )
