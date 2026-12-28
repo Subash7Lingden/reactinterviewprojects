@@ -16,6 +16,7 @@ import FormValidation from './components/14.formvalidation';
 import FileUpload from './components/15.fileuploadandpreview';
 import Quiz from './components/16.quizapp';
 import NestedComments from './components/17.nestedcomments';
+import PdfViewer from './components/18.pdfviewer';
 
 function App() {
 
@@ -39,6 +40,7 @@ function App() {
       <FileUpload />
       <Quiz />
       <NestedComments />
+      <PdfViewer />
     </div>
     
   )
