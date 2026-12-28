@@ -15,6 +15,7 @@ import DragAndDropFeature from './components/13.draganddrop';
 import FormValidation from './components/14.formvalidation';
 import FileUpload from './components/15.fileuploadandpreview';
 import Quiz from './components/16.quizapp';
+import NestedComments from './components/17.nestedcomments';
 
 function App() {
 
@@ -37,6 +38,7 @@ function App() {
       <FormValidation />
       <FileUpload />
       <Quiz />
+      <NestedComments />
     </div>
     
   )
