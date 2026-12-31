@@ -20,6 +20,7 @@ import PdfViewer from "./components/18.pdfviewer";
 import FireBaseTodo from "./components/19.firebasetodo";
 import FirebaseAuth from "./components/20.firebaseauthapplication";
 import DebounceApiCall from "./components/21.debounceapi";
+import SortData from "./components/22.sortdata";
 
 function App() {
   return (
@@ -51,6 +52,7 @@ function App() {
       />
       <FirebaseAuth />
       <DebounceApiCall />
+      <SortData />
     </div>
   );
 }
