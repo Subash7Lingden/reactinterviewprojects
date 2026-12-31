@@ -12,7 +12,7 @@ function Registration({ formData, setFormData, handleRegister }) {
           type="text"
           id="name"
           name="name"
-          value={formData.name}
+          value={formData.name ?? ""}
           placeholder="Enter your Full Name"
           onChange={(event) =>
             setFormData({
@@ -30,7 +30,7 @@ function Registration({ formData, setFormData, handleRegister }) {
           id="email"
           name="email"
           placeholder="Enter your Email"
-          value={formData.email}
+          value={formData.email ?? ""}
           onChange={(event) =>
             setFormData({
               ...formData,
@@ -47,7 +47,7 @@ function Registration({ formData, setFormData, handleRegister }) {
           id="password"
           name="password"
           placeholder="Enter your Password"
-          value={formData.password}
+          value={formData.password ?? ""}
           onChange={(event) =>
             setFormData({
               ...formData,
@@ -71,7 +71,7 @@ function Login({ formData, setFormData, handleLogin }) {
           id="email"
           name="email"
           placeholder="Enter your Email"
-          value={formData.email}
+          value={formData.email ?? ""}
           onChange={(event) => setFormData({
             ...formData,
             email: event.target.value 
@@ -86,7 +86,7 @@ function Login({ formData, setFormData, handleLogin }) {
           id="password"
           name="password"
           placeholder="Enter your Password"
-          value={formData.password}
+          value={formData.password ?? ""}
           onChange={(event) => setFormData({
             ...formData,
             password: event.target.value

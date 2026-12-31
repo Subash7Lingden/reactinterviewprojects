@@ -59,6 +59,7 @@ function FilterProducts() {
       <div className="filter-categories-container">
         {uniqueCategories.map((uniqueCategoryItem) => (
           <button
+          key={uniqueCategoryItem}
             onClick={() =>
               setCurrentSelectedCategory(
                 currentSelectedCategory !== "" &&

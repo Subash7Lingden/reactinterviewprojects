@@ -19,6 +19,7 @@ import NestedComments from "./components/17.nestedcomments";
 import PdfViewer from "./components/18.pdfviewer";
 import FireBaseTodo from "./components/19.firebasetodo";
 import FirebaseAuth from "./components/20.firebaseauthapplication";
+import DebounceApiCall from "./components/21.debounceapi";
 
 function App() {
   return (
@@ -49,6 +50,7 @@ function App() {
         }}
       />
       <FirebaseAuth />
+      <DebounceApiCall />
     </div>
   );
 }

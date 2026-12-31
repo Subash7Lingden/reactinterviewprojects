@@ -67,7 +67,7 @@ const FireBaseTodo = ({ authInfo = null}) => {
       <ul>
         {todos && todos.length > 0 ?
           todos.map((todoItem) => (
-            <Todo
+            <Todo key={todoItem.id}
               setInputValue={setInputValue}
               setCurrentEditedTodoID={setCurrentEditedTodoID}
               todoItem={todoItem}
